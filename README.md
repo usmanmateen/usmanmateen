@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**30 merged** · 20 open or in review, across 24 projects with 794,343 combined GitHub stars.
+**31 merged** · 19 open or in review, across 24 projects with 794,882 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -52,6 +52,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [huggingface/diffusers](https://github.com/huggingface/diffusers) | [Fix model imports when torchao is older than 0.15](https://github.com/huggingface/diffusers/pull/15095) | Merged 2026-10-21 |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | [fix(email): keep non-ASCII sender and recipient names readable](https://github.com/Unstructured-IO/unstructured/pull/4543) | Merged 2026-10-19 |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | [fix(xlsx): read .xls files whose Workbook stream ends in padding](https://github.com/Unstructured-IO/unstructured/pull/4545) | Merged 2026-10-19 |
+| [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) | [Retry newOrder without replaces when the ACME server rejects it as unauthorized](https://github.com/cert-manager/cert-manager/pull/9514) | Merged 2026-12-04 |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | [Convert F to I;16 modes without clipping to 255](https://github.com/python-pillow/Pillow/pull/10349) | Merged 2026-10-29 |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) | [Clip F to I conversion to the INT32 range](https://github.com/python-pillow/Pillow/pull/10373) | Merged 2026-11-06 |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [[PT FE] Return floating point from atan2 on integer inputs](https://github.com/openvinotoolkit/openvino/pull/38752) | Merged 2026-10-12 |
@@ -86,7 +87,6 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | [fix(dspy): encode MPO photos as JPEG in dspy.Image](https://github.com/stanfordnlp/dspy/pull/10595) | In review |
 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | [fix: avoid KeyError in DSTrace.get_sibling_exps for a node with several children](https://github.com/microsoft/RD-Agent/pull/1514) | In review |
 | [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | [fix(mgsm): match the native exemplars' answer format in native_cot strict-match](https://github.com/EleutherAI/lm-evaluation-harness/pull/4351) | In review |
-| [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) | [Retry newOrder without replaces when the ACME server rejects it as unauthorized](https://github.com/cert-manager/cert-manager/pull/9514) | In review |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [[PT FE] Keep floor_divide exact for whole quotients](https://github.com/openvinotoolkit/openvino/pull/38833) | In review |
 | [cupy/cupy](https://github.com/cupy/cupy) | [Fix parzen windows whose (M - 1) / 4 is an integer](https://github.com/cupy/cupy/pull/10514) | In review |
 | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | [fix(analyzer): keep the quotes out of quoted URL spans](https://github.com/data-privacy-stack/presidio/pull/2338) | In review |
