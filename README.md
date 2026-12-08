@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**31 merged** · 19 open or in review, across 24 projects with 795,732 combined GitHub stars.
+**32 merged** · 19 open or in review, across 25 projects with 796,667 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -70,6 +70,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [feat(text): let MarkdownRemover take custom Markdown patterns](https://github.com/NVIDIA-NeMo/Curator/pull/2495) | Merged 2026-10-22 |
 | [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: add an ONNX AveragePool model exported with count_include_pad=False 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1466) | Merged 2026-11-19 |
 | [nolze/msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) | [Fix is_encrypted() on an XLS stream ending in a partial record header](https://github.com/nolze/msoffcrypto-tool/pull/106) | Merged 2026-10-11 |
+| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | [Fix fp16 grouped Conv packed-weight offsets and per-group bias on arm64](https://github.com/microsoft/onnxruntime/pull/33598) | Merged 2026-10-28 |
 <!-- merged:end -->
 
 <details>
