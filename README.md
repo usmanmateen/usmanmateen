@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**32 merged** · 18 open or in review, across 24 projects with 753,822 combined GitHub stars.
+**33 merged** · 18 open or in review, across 24 projects with 754,289 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -43,6 +43,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: compute LogSoftmax without taking the log of softmax 🤖🤖🤖](https://github.com/opencv/opencv/pull/30545) | Merged 2026-11-13 |
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: compute LogSoftmax without taking the log of softmax (5.x) 🤖🤖🤖](https://github.com/opencv/opencv/pull/30816) | Merged 2026-11-15 |
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: read count_include_pad in the ONNX AveragePool importer 🤖🤖🤖](https://github.com/opencv/opencv/pull/30842) | Merged 2026-11-19 |
+| [opencv/opencv](https://github.com/opencv/opencv) | [dnn: run ONNX Gelu(approximate='tanh') with the tanh layer 🤖🤖🤖](https://github.com/opencv/opencv/pull/31513) | Merged 2026-12-10 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(xlsx): keep CMYK pictures instead of dropping or re-rendering them](https://github.com/docling-project/docling/pull/4664) | Merged 2026-10-08 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(odf): keep CMYK pictures instead of dropping them](https://github.com/docling-project/docling/pull/4666) | Merged 2026-10-08 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(odf): keep ODS pictures anchored to the sheet](https://github.com/docling-project/docling/pull/4678) | Merged 2026-10-14 |
