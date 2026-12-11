@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**33 merged** · 18 open or in review, across 24 projects with 754,289 combined GitHub stars.
+**33 merged** · 20 open or in review, across 24 projects with 754,704 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -85,6 +85,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | [fix: prefer cp1252 when the charset detector ties](https://github.com/microsoft/markitdown/pull/2679) | In review |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Test] Add a test for the DeepEncoder rel-pos attention kernel](https://github.com/vllm-project/vllm/pull/62858) | In review |
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: include the dilation in SAME padding for convolutions 🤖🤖🤖](https://github.com/opencv/opencv/pull/31196) | In review |
+| [opencv/opencv](https://github.com/opencv/opencv) | [dnn: use ONNX Resize scales for coordinates when the output size is rounded down 🤖🤖🤖](https://github.com/opencv/opencv/pull/31549) | In review |
 | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | [fix(dspy): encode MPO photos as JPEG in dspy.Image](https://github.com/stanfordnlp/dspy/pull/10595) | In review |
 | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | [fix: avoid KeyError in DSTrace.get_sibling_exps for a node with several children](https://github.com/microsoft/RD-Agent/pull/1514) | In review |
 | [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | [fix(mgsm): match the native exemplars' answer format in native_cot strict-match](https://github.com/EleutherAI/lm-evaluation-harness/pull/4351) | In review |
@@ -98,6 +99,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): count hash characters, not runs, in SymbolsToWordsFilter](https://github.com/NVIDIA-NeMo/Curator/pull/2519) | In review |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): keep punctuation that follows a URL in UrlRemover](https://github.com/NVIDIA-NeMo/Curator/pull/2520) | In review |
 | [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX Conv models with auto_pad SAME_UPPER and dilation 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1481) | In review |
+| [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX bilinear Resize models with scales that do not give an integer size 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1508) | In review |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(html): keep CMYK images and skip undecodable ones instead of failing](https://github.com/docling-project/docling/pull/4681) | Superseded · Superseded by #4683, which has the same fix plus MHTML support. |
 <!-- open:end -->
 
