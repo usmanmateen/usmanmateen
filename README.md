@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**33 merged** · 20 open or in review, across 24 projects with 755,604 combined GitHub stars.
+**35 merged** · 18 open or in review, across 24 projects with 756,327 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -44,6 +44,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: compute LogSoftmax without taking the log of softmax (5.x) 🤖🤖🤖](https://github.com/opencv/opencv/pull/30816) | Merged 2026-11-15 |
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: read count_include_pad in the ONNX AveragePool importer 🤖🤖🤖](https://github.com/opencv/opencv/pull/30842) | Merged 2026-11-19 |
 | [opencv/opencv](https://github.com/opencv/opencv) | [dnn: run ONNX Gelu(approximate='tanh') with the tanh layer 🤖🤖🤖](https://github.com/opencv/opencv/pull/31513) | Merged 2026-12-10 |
+| [opencv/opencv](https://github.com/opencv/opencv) | [dnn: use ONNX Resize scales for coordinates when the output size is rounded down 🤖🤖🤖](https://github.com/opencv/opencv/pull/31549) | Merged 2026-12-14 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(xlsx): keep CMYK pictures instead of dropping or re-rendering them](https://github.com/docling-project/docling/pull/4664) | Merged 2026-10-08 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(odf): keep CMYK pictures instead of dropping them](https://github.com/docling-project/docling/pull/4666) | Merged 2026-10-08 |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(odf): keep ODS pictures anchored to the sheet](https://github.com/docling-project/docling/pull/4678) | Merged 2026-10-14 |
@@ -70,6 +71,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): drop whitespace tokens from the Chinese word splitter](https://github.com/NVIDIA-NeMo/Curator/pull/2492) | Merged 2026-10-18 |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [feat(text): let MarkdownRemover take custom Markdown patterns](https://github.com/NVIDIA-NeMo/Curator/pull/2495) | Merged 2026-10-22 |
 | [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: add an ONNX AveragePool model exported with count_include_pad=False 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1466) | Merged 2026-11-19 |
+| [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX bilinear Resize models with scales that do not give an integer size 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1508) | Merged 2026-12-14 |
 | [nolze/msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) | [Fix is_encrypted() on an XLS stream ending in a partial record header](https://github.com/nolze/msoffcrypto-tool/pull/106) | Merged 2026-10-11 |
 | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | [Fix fp16 grouped Conv packed-weight offsets and per-group bias on arm64](https://github.com/microsoft/onnxruntime/pull/33598) | Merged 2026-10-28 |
 <!-- merged:end -->
@@ -80,7 +82,6 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 <!-- open:start -->
 | Project | Pull request | Status |
 |---|---|---|
-| [opencv/opencv](https://github.com/opencv/opencv) | [dnn: use ONNX Resize scales for coordinates when the output size is rounded down 🤖🤖🤖](https://github.com/opencv/opencv/pull/31549) | Approved |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [[CPU] Make f32 Mod and FloorMod exact](https://github.com/openvinotoolkit/openvino/pull/38931) | Approved |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [[TF FE] Keep FloorDiv and TruncateDiv exact for whole quotients](https://github.com/openvinotoolkit/openvino/pull/38946) | Approved |
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | [fix: prefer cp1252 when the charset detector ties](https://github.com/microsoft/markitdown/pull/2679) | In review |
@@ -99,7 +100,6 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): count hash characters, not runs, in SymbolsToWordsFilter](https://github.com/NVIDIA-NeMo/Curator/pull/2519) | In review |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): keep punctuation that follows a URL in UrlRemover](https://github.com/NVIDIA-NeMo/Curator/pull/2520) | In review |
 | [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX Conv models with auto_pad SAME_UPPER and dilation 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1481) | In review |
-| [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX bilinear Resize models with scales that do not give an integer size 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1508) | In review |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(html): keep CMYK images and skip undecodable ones instead of failing](https://github.com/docling-project/docling/pull/4681) | Superseded · Superseded by #4683, which has the same fix plus MHTML support. |
 <!-- open:end -->
 
