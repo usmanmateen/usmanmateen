@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**38 merged** · 15 open or in review, across 24 projects with 760,876 combined GitHub stars.
+**38 merged** · 17 open or in review, across 24 projects with 761,281 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -96,6 +96,8 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | [fix(analyzer): keep the quotes out of quoted URL spans](https://github.com/data-privacy-stack/presidio/pull/2338) | In review |
 | [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio) | [fix(analyzer): include the port and path of URLs with an explicit port](https://github.com/data-privacy-stack/presidio/pull/2340) | In review |
 | [cupy/cupy](https://github.com/cupy/cupy) | [Fix parzen windows whose (M - 1) / 4 is an integer](https://github.com/cupy/cupy/pull/10514) | In review |
+| [cupy/cupy](https://github.com/cupy/cupy) | [Fix KDTree.query ignoring distance_upper_bound when k > 1](https://github.com/cupy/cupy/pull/10625) | In review |
+| [cupy/cupy](https://github.com/cupy/cupy) | [Fix periodic extrapolation of CubicSpline](https://github.com/cupy/cupy/pull/10626) | In review |
 | [apple/coremltools](https://github.com/apple/coremltools) | [Match scalar constants to fp16 inputs in log2, log10, expm1, asinh, acosh, hardtanh and atan2](https://github.com/apple/coremltools/pull/2894) | In review |
 | [pytorch/executorch](https://github.com/pytorch/executorch) | [Decompose aten.var_mean.correction in to_edge](https://github.com/pytorch/executorch/pull/23681) | In review |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): count hash characters, not runs, in SymbolsToWordsFilter](https://github.com/NVIDIA-NeMo/Curator/pull/2519) | In review |
