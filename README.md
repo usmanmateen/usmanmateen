@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**38 merged** · 17 open or in review, across 24 projects with 761,281 combined GitHub stars.
+**41 merged** · 18 open or in review, across 25 projects with 761,977 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
@@ -77,6 +77,9 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [opencv/opencv_extra](https://github.com/opencv/opencv_extra) | [dnn: ONNX bilinear Resize models with scales that do not give an integer size 🤖🤖🤖](https://github.com/opencv/opencv_extra/pull/1508) | Merged 2026-12-14 |
 | [nolze/msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) | [Fix is_encrypted() on an XLS stream ending in a partial record header](https://github.com/nolze/msoffcrypto-tool/pull/106) | Merged 2026-10-11 |
 | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | [Fix fp16 grouped Conv packed-weight offsets and per-group bias on arm64](https://github.com/microsoft/onnxruntime/pull/33598) | Merged 2026-10-28 |
+| [myhloli/DocVortex](https://github.com/myhloli/DocVortex) | [fix(docx): keep the base text of phonetic guides](https://github.com/myhloli/DocVortex/pull/61) | Merged 2026-12-26 |
+| [myhloli/DocVortex](https://github.com/myhloli/DocVortex) | [fix(html): keep lists placed directly inside a list](https://github.com/myhloli/DocVortex/pull/62) | Merged 2026-12-26 |
+| [myhloli/DocVortex](https://github.com/myhloli/DocVortex) | [fix(docx): keep table text whose link has no usable target](https://github.com/myhloli/DocVortex/pull/63) | Merged 2026-12-26 |
 <!-- merged:end -->
 
 <details>
@@ -100,6 +103,7 @@ I fix bugs I can reproduce, one pull request per bug, each with a minimal repro 
 | [cupy/cupy](https://github.com/cupy/cupy) | [Fix periodic extrapolation of CubicSpline](https://github.com/cupy/cupy/pull/10626) | In review |
 | [apple/coremltools](https://github.com/apple/coremltools) | [Match scalar constants to fp16 inputs in log2, log10, expm1, asinh, acosh, hardtanh and atan2](https://github.com/apple/coremltools/pull/2894) | In review |
 | [pytorch/executorch](https://github.com/pytorch/executorch) | [Decompose aten.var_mean.correction in to_edge](https://github.com/pytorch/executorch/pull/23681) | In review |
+| [pytorch/TensorRT](https://github.com/pytorch/TensorRT) | [fix(converters): keep output_padding larger than padding in transposed convolutions](https://github.com/pytorch/TensorRT/pull/5201) | In review |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): count hash characters, not runs, in SymbolsToWordsFilter](https://github.com/NVIDIA-NeMo/Curator/pull/2519) | In review |
 | [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator) | [fix(text): keep punctuation that follows a URL in UrlRemover](https://github.com/NVIDIA-NeMo/Curator/pull/2520) | In review |
 | [docling-project/docling](https://github.com/docling-project/docling) | [fix(html): keep CMYK images and skip undecodable ones instead of failing](https://github.com/docling-project/docling/pull/4681) | Superseded · Superseded by #4683, which has the same fix plus MHTML support. |
