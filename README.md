@@ -31,7 +31,7 @@ I'm a Software Developer at **Energy One**, building enterprise energy-trading (
 I fix bugs I can reproduce, one pull request per bug, each with a minimal repro and a test that fails before the fix. Most of them come from comparing a converter or runtime against eager PyTorch on edge values (NaN, infinities, −0.0, integer overflow), or from feeding real documents to parsers.
 
 <!-- counts:start -->
-**41 merged** · 18 open or in review, across 25 projects with 764,780 combined GitHub stars.
+**41 merged** · 18 open or in review, across 25 projects with 765,231 combined GitHub stars.
 <!-- counts:end -->
 
 **Merged**
